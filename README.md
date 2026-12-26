@@ -8,7 +8,7 @@ The script renders a picometer-scale spatial potential energy profile from $x = 
 
 * **Triangular Potential Barrier $V(x)$:** Plots the linear barrier decay $V(x) = \phi_W - e E_{\text{peak}} x$ relative to the Fermi level reference.
 * **WKB Tunneling Region & Turning Point:** Shades the classically forbidden tunneling zone up to the classical turning point $x_t = 9.00\ \text{pm}$, displaying an exact WKB transmission probability of $P_{\text{WKB}} = 87.77\%$.
-* **Coupled System Summary Box:** Embeds key derived system parameters directly on the plot, including characteristic impedance ($Z_0 = 141.42\ \Omega$), RLC current peak ($I_{\text{peak}} = 334.9\ \text{A}$ at $t_p = 21.73\ \text{ns}$), Fowler-Nordheim trigger current ($I_{\max} = 62.83\ \text{mA}$), and initial ionic Child-Langmuir density ($J_{CL,\text{ionic}}(0) = 16,934.89\ \text{A/m}^2$).
+* **Coupled System Summary Box:** Embeds key derived system parameters directly on the plot, including characteristic impedance ($Z_0 = 141.42\ \Omega$), RLC current peak ($I_{\text{peak}} = 334.9\ \text{A}$ at $t_p = 21.73\ \text{ns}$), Fowler-Nordheim trigger current ($I_{\max} = 62.83\ \text{mA}$), and initial ionic Child-Langmuir density ($J_{\text{CL},\text{ionic}}(0) = 16,934.89\ \text{A/m}^2$).
 
 ## 🛠️ Technical Details & Specifications
 
