@@ -13,7 +13,9 @@ The script renders a picometer-scale spatial potential energy profile from $x = 
 ## 🛠️ Technical Details & Specifications
 
 * **Mathematical Foundations:** Solves the exact WKB transmission integral via adaptive quadrature (`scipy.integrate.quad`) with classical turning point $x_t = \phi_W / E_{\text{peak}}$:
+
 $$P_{\text{WKB}} = \exp\left(-2 \int_0^{x_t} \frac{\sqrt{2 m_e (\phi_W - e E_{\text{peak}} x)}}{\hbar}\, dx\right)$$
+
 * **Core Dependencies:** `numpy`, `scipy`, `matplotlib`.
 * **Execution Paradigm:** Computes exact adaptive quadrature over the triangular barrier, evaluates coupled circuit/emission metrics, and renders a 300 DPI annotated figure.
 
