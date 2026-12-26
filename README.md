@@ -1,6 +1,6 @@
 # Exact WKB Potential Barrier Profile & Quantum Tunneling Transmission
 
-This component implements the numerical integration of the **Wentzel–Kramers–Brillouin (WKB) potential barrier** and evaluates the **quantum tunneling transmission probability** ($P_{\text{WKB}}$) for electrons at the Fermi level ($\mathcal{E}_F = 5.78\ \text{eV}$) of a tungsten cathode ($\phi_W = 4.5\ \text{eV}$) under an extreme apex electric field ($E_{\text{peak}} = 5.0 \times 10^{11}\ \text{V/m}$). It bridges picometer-scale quantum barrier penetration with macroscopic UHV discharge parameters.
+This component implements the numerical integration of the **Wentzel–Kramers–Brillouin (WKB) potential barrier** and evaluates the **quantum tunneling transmission probability** ($P_{\text{WKB}}$) for electrons at the Fermi level ($`\mathcal{E}_F = 5.78\ \text{eV}`$) of a tungsten cathode ($\phi_W = 4.5\ \text{eV}$) under an extreme apex electric field ($E_{\text{peak}} = 5.0 \times 10^{11}\ \text{V/m}$). It bridges picometer-scale quantum barrier penetration with macroscopic UHV discharge parameters.
 
 ## 📊 Visual Output
 
